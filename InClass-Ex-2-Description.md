@@ -22,21 +22,21 @@ a {
 }
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/InClass2/AddtoGoogle/Output/Recently%20visited%20page.png)
 
-Rock, Paper, Scissors:
+**Rock, Paper, Scissors:**
 
 For this game I have considered that if ComputerChoice < 0.27 then it will be rock, if it is <= 0.65 then it is paper and above it will be Scissors. The computer will ask the user to choose among these 3 and it will give the result basing on its choice. If both are same then its a tie other wise the result will vary basing on the random choice of computer and the .
 
 
-Tie Case:
+**Tie Case:**
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/InClass2/RockPaperScissors/Output/tie%20case.png)
 
-Scissors wins:
+**Scissors wins:**
 
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/InClass2/RockPaperScissors/Output/Scissors%20wins.png)
 
-rock wins:
+**rock wins:**
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/InClass2/RockPaperScissors/Output/rock%20wins.png)
 
-Paper Wins:
+**Paper Wins:**
 
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/InClass2/RockPaperScissors/Output/Paper%20wins.png)
