@@ -11,3 +11,4 @@ In this task I tried to align the most recently visited pages page of Google lik
     margin-right: 0;
   }
 }
+![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/InClass2/AddtoGoogle/Output/Recently%20visited%20page.png)
