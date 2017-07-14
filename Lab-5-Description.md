@@ -8,8 +8,11 @@ For this I have used 2 APIs of Google which are "maps api" and the other one is 
 
 I have created a controller called PlaceCtrl and weatherCtrl for the same.
 
-
+![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%205/documentation/Google%20API.png)
 
 Videos App:
 
 For this I have used Free sound API and Youtube API. I could not get the output though I created a service, controller and also obtained a key from the account which is "f736f952ee6ad294c3b82028637ad277"
+
+
+![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%205/documentation/VideosApp.png)
