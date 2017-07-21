@@ -11,7 +11,7 @@ out of which first four are added and edited only by admin and latter 2 can be d
 
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%206/documentation/index.png)
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%206/documentation/student%20page.png)
-
+The Address and Phone number are not required fields so admin can leave them blank and student can also add/edit them.
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%206/documentation/only_admin_edit.png)
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%206/documentation/only_admin_del.png)
 
