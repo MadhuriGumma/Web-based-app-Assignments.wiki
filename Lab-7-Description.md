@@ -7,7 +7,7 @@ I have used D3.js library to represent the obtained data in the form of a bubble
 Output Screenshot:
 ![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%207/documentation/Twitter_bubbledata.png)
 
-https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%207/documentation/Twitter_bubbledata2.png
+![](https://github.com/MadhuriGumma/Web-based-app-Assignments/blob/master/Lab%207/documentation/Twitter_bubbledata2.png)
 
 My Story Chart:
 
