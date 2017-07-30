@@ -5,7 +5,7 @@ For this assignment I have used the following languages to build the app:
 1. HTML 5
 2. Internal CSS
 
-I have used all the elements mentioned in the in-class description like image, div and span, hyperlink to social media etc.
+I have used all the elements mentioned in the in-class description like image, div and span, Youtube embed link for Github tutorial etc.
 
 The output screen shots are mentioned below:
 
